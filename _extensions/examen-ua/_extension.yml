@@ -1,0 +1,20 @@
+title: Plantilla de Examen Uniatlantico
+author: Docente
+version: 1.0.0
+quarto-required: ">=1.4.0"
+contributes:
+  formats:
+    pdf:
+      template: template.tex
+      filters:
+        - columnas.lua
+      pdf-engine: pdflatex
+      geometry:
+        - letterpaper
+        - top=0.8cm
+        - bottom=0.8cm
+        - left=0.9cm
+        - right=0.9cm
+      columnas: 2
+      tipo-examen: Examen parcial
+      font-size: 9pt

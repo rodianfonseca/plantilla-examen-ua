@@ -1,0 +1,65 @@
+---
+format: examen-ua-pdf
+asignatura: Botánica II
+periodo: 2025-1
+grupo: 2
+programa: Biología
+facultad: Ciencias Básicas
+tipo-examen: Examen parcial
+temas: Evolución de las semillas y Gimnospermas
+date: 2026-10-14
+logo: ua.png
+---
+
+1. Empareje los términos con la descripción o función.
+
+   | Término | Descripción/Función |
+   |---|---|
+   | A. Grano de polen | ( ) Condición reproductiva caracterizada por la producción de dos tipos distintos de esporas, constituyendo el prerrequisito evolutivo indispensable para la formación del óvulo. |
+   | B. Nucela | ( ) Unidad de dispersión de las espermatófitas, definida estructuralmente como un óvulo maduro que contiene un embrión esporofítico ($2n$), tejido nutricional de reserva y cubiertas protectoras. |
+   | C. Heterosporia | ( ) Megasporangio carnoso de las plantas con semilla, tejido en cuyo interior ocurre la meiosis, se retiene la megáspora funcional y se desarrolla el gametófito femenino. |
+   | D. Semilla | ( ) Capa de tejido diploide ($2n$) de la generación esporofítica parental que envuelve a la nucela y que, tras la fecundación, se transforma en la cubierta protectora o cubierta seminal (testa). |
+   | E. Tegumento | ( ) Microgametofito masculino inmaduro y protegido por una pared celular impregnada de esporopolenina, especializado para ser transportado pasiva o activamente hasta la cercanía del óvulo. |
+
+2. Identifique las estructuras indicadas en el óvulo típico de una gimnosperma.
+
+   ![](semilla-gimnosperma.png){width=78% fig-align="center"}
+
+   | | |
+   |---|---|
+   | **a.** \linea{2.7cm} | **b.** \linea{2.7cm} |
+   | **c.** \linea{2.7cm} | **d.** \linea{2.7cm} |
+   | **e.** \linea{2.7cm} | |
+
+::: {.columnbreak}
+:::
+
+3. Elija la respuesta correcta. Sólo puede escoger una opción.
+
+   a. ¿Qué grupo de gimnospermas vivientes se caracteriza por poseer elementos de los vasos en su xilema, un rasgo anatómico compartido con las angiospermas?
+      a. Cycadophyta
+      b. Ginkgophyta
+      c. Coniferophyta
+      d. Gnetophyta
+
+   b. ¿En qué grupos de gimnospermas actuales la fecundación aún involucra espermatozoides mótiles y multiflagelados (zooidogamia)?
+      a. Coniferophyta y Gnetophyta
+      b. Cycadophyta y Ginkgophyta
+      c. Gnetophyta y Cycadophyta
+      d. Coniferophyta y Ginkgophyta
+
+   c. En una semilla madura de gimnosperma, ¿cuál es el tejido haploide ($n$) que actúa como reserva nutricional para el embrión?
+      a. Los tejidos tegumentarios
+      b. El megagametofito
+      c. El megasporangio
+      d. La cubierta seminal (testa)
+
+   d. ¿Qué linaje extinto del Devónico es considerado el probable ancestro de las plantas con semilla al presentar cámbium vascular bifacial pero reproducirse por esporas libres?
+      a. Riniófitos (*Rhynia*)
+      b. Progimnospermas (*Archaeopteris*)
+      c. Briófitos (*Marchantia*)
+      d. Helechos leptosporangiados
+
+4. Cómo la transición desde la heterosporia hasta la retención de la megaspora dentro del megasporangio (nucela) y la reducción a una sola megaspora funcional representaron una ventaja adaptativa frente a las plantas vasculares sin semilla.
+
+5. El ciclo reproductivo de muchas coníferas se extiende por un período dilatado de hasta dos años desde la aparición de los estróbilos y la polinización inicial hasta la fecundación y la dispersión de las semillas. Argumente las ventajas evolutivas de esta cronología en ecosistemas boreales y templados.

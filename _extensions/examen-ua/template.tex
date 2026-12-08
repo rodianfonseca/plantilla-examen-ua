@@ -1,0 +1,79 @@
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage[spanish, es-tabla]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{graphicx}
+\usepackage{multicol}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[$for(geometry)$$geometry$$sep$,$endfor$]{geometry}
+
+% Tipografía sin serifa y tamaño compacto (9pt por defecto)
+\renewcommand{\familydefault}{\sfdefault}
+\AtBeginDocument{\fontsize{$font-size$}{10.5pt}\selectfont}
+
+% Ajuste automático de imágenes al ancho de la columna
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\makeatother
+\setkeys{Gin}{width=\maxwidth, keepaspectratio}
+
+% Optimización extrema de espacio en listas y columnas
+\setlength{\columnsep}{1.1em}
+\setlength{\multicolsep}{2pt}
+\setlist[enumerate,1]{leftmargin=1.35em, itemsep=4pt, topsep=2pt, parsep=1pt}
+\setlist[enumerate,2]{label=\alph*), leftmargin=1.25em, itemsep=1pt, topsep=1pt, parsep=0pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+% Macros útiles para escribir rápido en Markdown
+\newcommand{\linea}[1]{\rule{#1}{0.4pt}}
+\newcommand{\hueco}{(\hspace{1.2em})}
+
+$if(header-includes)$
+$for(header-includes)$
+$header-includes$
+$endfor$
+$endif$
+
+\pagestyle{empty}
+
+\begin{document}
+\thispagestyle{empty}
+
+% --- ENCABEZADO COMPACTO ---
+\noindent
+\begin{minipage}[b]{0.72\textwidth}
+  {\LARGE \textbf{$asignatura$}}$if(periodo)$ \normalsize($periodo$)$endif$\\[1pt]
+  {\normalsize $programa$$if(grupo)$ — Grupo $grupo$$endif$ \textperiodcentered\ Facultad de $facultad$}\\[1pt]
+  {\small \textbf{$tipo-examen$}$if(temas)$: $temas$$endif$}
+\end{minipage}%
+\hfill
+\begin{minipage}[b]{0.26\textwidth}
+  \begin{flushright}
+    $if(logo)$
+    \includegraphics[height=3.4em]{$logo$}
+    $endif$
+  \end{flushright}
+\end{minipage}
+
+\vspace{2pt}
+\noindent\rule{\linewidth}{0.6pt}
+\vspace{2pt}
+
+% --- DATOS DEL ESTUDIANTE Y FECHA EN UNA SOLA LÍNEA ---
+\noindent
+\textbf{Nombre:} \hrulefill \hspace{1.5ex}
+\textbf{Fila:} \linea{1.8em} \hspace{1ex}
+\textbf{Puesto:} \linea{1.8em}%
+$if(date)$ \hspace{1.5ex} \textbf{Fecha:} $date$$endif$
+
+\vspace{4pt}
+
+% --- CUERPO DEL EXAMEN ---
+\begin{multicols}{$columnas$}
+$body$
+\end{multicols}
+
+\end{document}
